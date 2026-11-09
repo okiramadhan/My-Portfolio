@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import {
   Navbar,
   Hero,
@@ -11,6 +12,16 @@ import {
 import './App.css';
 
 function App() {
+  useEffect(() => {
+    // Ensure dark mode is permanently enabled
+    document.documentElement.classList.add('dark');
+    try {
+      localStorage.removeItem('darkMode');
+    } catch {
+      // ignore
+    }
+  }, []);
+
   return (
     <>
       {/* Navbar */}
@@ -29,7 +40,7 @@ function App() {
       {/* Footer */}
       <Footer />
     </>
-  )
+  );
 }
 
-export default App
+export default App;

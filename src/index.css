@@ -49,6 +49,125 @@ body {
     linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
 }
 
+/* ==========================================================================
+   Cyber Grid Animation Styles for Hero Section
+   ========================================================================== */
+@keyframes gridDrift {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 64px 64px;
+  }
+}
+
+@keyframes scanBeam {
+  0% {
+    top: -5%;
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.8;
+  }
+  85% {
+    opacity: 0.8;
+  }
+  100% {
+    top: 105%;
+    opacity: 0;
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(-30px, 20px) scale(1.08);
+  }
+}
+
+@keyframes floatReverse {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(35px, -25px) scale(1.06);
+  }
+}
+
+/* Layer 1: Continuous slow moving cyber grid */
+.animate-grid-drift {
+  background-size: 36px 36px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  animation: gridDrift 28s linear infinite;
+}
+
+/* Layer 2: Interactive grid illumination following mouse position */
+.hero-grid-interactive {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-size: 36px 36px;
+  background-image: 
+    linear-gradient(to right, rgba(6, 182, 212, 0.35) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(6, 182, 212, 0.35) 1px, transparent 1px);
+  animation: gridDrift 28s linear infinite;
+  mask-image: radial-gradient(
+    420px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  -webkit-mask-image: radial-gradient(
+    420px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+
+/* Layer 3: Soft ambient radial spotlight following cursor */
+.hero-mouse-spotlight {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    520px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(6, 182, 212, 0.12),
+    rgba(59, 130, 246, 0.05) 50%,
+    transparent 80%
+  );
+}
+
+/* Layer 4: Cyber scanline laser passing through the grid */
+.animate-scan-beam {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(6, 182, 212, 0.1) 15%,
+    rgba(6, 182, 212, 0.8) 50%,
+    rgba(59, 130, 246, 0.8) 75%,
+    transparent 100%
+  );
+  box-shadow: 0 0 18px 2px rgba(6, 182, 212, 0.45);
+  animation: scanBeam 8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Floating animation utilities */
+.animate-float-slow {
+  animation: floatSlow 14s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: floatReverse 18s ease-in-out infinite;
+}
+
 /* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 8px;

@@ -2,12 +2,12 @@ import type { Project, Skill, Experience, Education, SocialLink } from '../types
 
 export const PERSONAL_INFO = {
   name: 'Muhammad Oki Ramadhan',
-  title: 'Frontend Developer',
-  subtitle: 'Frontend Developer | React.js, Next.js, Flutter, React Native, TypeScript',
+  title: 'Software Developer',
+  subtitle: 'Software Developer | React.js, Next.js, Flutter, React Native, TypeScript',
   email: 'okiramadhan05@gmail.com',
   phone: '+62 877-9218-4448',
   location: 'Bandung, West Java, Indonesia',
-  bio: 'A passionate Frontend & Mobile Developer specializing in React.js, Next.js, Flutter, React Native, and TypeScript. Experienced in building enterprise systems, mobile applications, and high-performance digital platforms.',
+  bio: 'A passionate Software Developer specializing in React.js, Next.js, Flutter, React Native, and TypeScript. Experienced in building enterprise systems, mobile applications, and high-performance digital platforms.',
 };
 
 export const SOCIAL_LINKS: SocialLink[] = [
@@ -47,7 +47,7 @@ export const EXPERIENCE: Experience[] = [
   {
     id: 1,
     company: 'PT. Metanouva Informatika (Digitak)',
-    position: 'Frontend Developer (Full-time)',
+    position: 'Software Developer (Full-time)',
     duration: 'Present',
     startDate: 'September 2026',
     endDate: 'Present',
@@ -62,7 +62,7 @@ export const EXPERIENCE: Experience[] = [
   {
     id: 2,
     company: 'PT. Metanouva Informatika (Digitak)',
-    position: 'Frontend Developer (Part-time)',
+    position: 'Software Developer (Part-time)',
     duration: '1 yr',
     startDate: 'September 2025',
     endDate: 'August 2026',
