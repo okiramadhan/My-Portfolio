@@ -31,7 +31,11 @@ export const SOCIAL_LINKS: SocialLink[] = [
 export const SKILLS: Skill[] = [
   {
     category: 'Frontend',
-    skills: ['React.js', 'Next.js', 'TypeScript', 'Tailwind CSS', 'HTML5', 'CSS3', 'Redux', 'Laravel'],
+    skills: ['React.js', 'Next.js', 'TypeScript', 'Tailwind CSS', 'HTML5', 'CSS3', 'Redux'],
+  },
+  {
+    category: 'Backend',
+    skills: ['Laravel', 'MySQL', 'Redis'],
   },
   {
     category: 'Mobile',

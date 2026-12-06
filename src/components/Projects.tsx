@@ -47,7 +47,7 @@ export const Projects = () => {
                   hasDemo ? 'cursor-pointer' : ''
                 }`}
                 style={{ animationDelay: `${index * 0.1}s` }}
-                title={hasDemo ? `Buka ${project.title}` : undefined}
+                title={hasDemo ? `Open ${project.title}` : undefined}
               >
                 {/* Image Container with Mock Header & Zoom */}
                 <div className="relative h-56 bg-slate-100 dark:bg-slate-950 overflow-hidden">
@@ -64,7 +64,7 @@ export const Projects = () => {
                   {hasDemo && (
                     <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                       <span className="text-white text-xs font-semibold flex items-center gap-2 bg-slate-900/90 px-4 py-2 rounded-full backdrop-blur-md border border-white/20 shadow-xl transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
-                        <span>Buka Website / App</span>
+                        <span>Open Website / App</span>
                         <FiExternalLink />
                       </span>
                     </div>
@@ -104,7 +104,7 @@ export const Projects = () => {
                         rel="noopener noreferrer"
                         className="flex-1 px-4 py-2.5 bg-gradient-to-r from-blue-600 via-cyan-600 to-teal-600 hover:from-blue-700 hover:via-cyan-700 hover:to-teal-700 text-white font-semibold rounded-xl hover:shadow-lg hover:shadow-cyan-500/25 transition-all duration-300 flex items-center justify-center gap-2 group/link text-sm cursor-pointer"
                       >
-                        <span>Kunjungi</span>
+                        <span>Visit</span>
                         <FiArrowRight className="group-hover/link:translate-x-1 transition-transform" />
                       </a>
                     )}
@@ -120,7 +120,7 @@ export const Projects = () => {
                       </a>
                     ) : (
                       !hasDemo && (
-                        <span className="text-xs text-gray-400 italic py-2">Link segera hadir</span>
+                        <span className="text-xs text-gray-400 italic py-2">Link coming soon</span>
                       )
                     )}
                   </div>

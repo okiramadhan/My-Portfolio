@@ -1,11 +1,13 @@
 import { SKILLS } from '../constants';
-import { FiLayout, FiSmartphone, FiCpu } from 'react-icons/fi';
+import { FiLayout, FiServer, FiSmartphone, FiCpu } from 'react-icons/fi';
 
 export const Skills = () => {
   const getCategoryIcon = (category: string) => {
     switch (category.toLowerCase()) {
       case 'frontend':
         return <FiLayout size={20} className="text-blue-500" />;
+      case 'backend':
+        return <FiServer size={20} className="text-emerald-500" />;
       case 'mobile':
         return <FiSmartphone size={20} className="text-cyan-500" />;
       default:
@@ -17,8 +19,10 @@ export const Skills = () => {
     switch (category.toLowerCase()) {
       case 'frontend':
         return 'from-blue-500 to-cyan-500';
+      case 'backend':
+        return 'from-emerald-500 to-teal-500';
       case 'mobile':
-        return 'from-cyan-500 to-teal-500';
+        return 'from-cyan-500 to-indigo-500';
       default:
         return 'from-teal-500 to-indigo-500';
     }
@@ -43,7 +47,7 @@ export const Skills = () => {
         </div>
 
         {/* Skills Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {SKILLS.map((skillGroup, index) => (
             <div
               key={index}

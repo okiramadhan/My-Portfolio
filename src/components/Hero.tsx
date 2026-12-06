@@ -114,14 +114,14 @@ export const Hero = () => {
                 onClick={() => scrollToSection('projects')}
                 className="px-8 py-3.5 bg-gradient-to-r from-blue-600 via-cyan-600 to-teal-600 hover:from-blue-700 hover:via-cyan-700 hover:to-teal-700 text-white font-semibold rounded-xl shadow-lg shadow-blue-500/25 hover:shadow-cyan-500/40 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300 flex items-center justify-center gap-2 group cursor-pointer"
               >
-                <span>Lihat Project Saya</span>
+                <span>View My Projects</span>
                 <FiArrowRight className="group-hover:translate-x-1 transition-transform" />
               </button>
               <button
                 onClick={() => scrollToSection('contact')}
                 className="px-8 py-3.5 bg-slate-800/80 backdrop-blur-md text-slate-100 border border-slate-700 hover:border-cyan-400 font-semibold rounded-xl hover:bg-slate-700/80 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300 shadow-sm cursor-pointer"
               >
-                Hubungi Saya
+                Contact Me
               </button>
             </div>
 
